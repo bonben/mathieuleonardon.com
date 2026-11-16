@@ -1,0 +1,369 @@
+---
+layout: none
+title: About
+permalink: /
+---
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mathieu Léonardon | Associate Professor, IMT Atlantique &amp; Lab-STICC</title>
+  <meta name="description"
+    content="Mathieu Léonardon, Associate Professor in Electronics at IMT Atlantique (Brest, France). Hardware and software implementations of signal processing and AI algorithms.">
+  <meta name="keywords" content="{{ site.keywords }}">
+  <meta name="author" content="Mathieu Léonardon">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#fcfcfc">
+  <link rel="canonical" href="{{ '/' | absolute_url }}">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Mathieu Léonardon">
+  <meta property="og:title" content="Mathieu Léonardon, Associate Professor at IMT Atlantique">
+  <meta property="og:description"
+    content="Hardware and software implementations of signal processing and AI algorithms.">
+  <meta property="og:url" content="{{ '/' | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/img/mathieu-leonardon.jpg' | absolute_url }}">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+
+  {% include brain-head.liquid %}
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "{{ '/' | absolute_url }}#person",
+    "name": "Mathieu Léonardon",
+    "jobTitle": "Associate Professor in Electronics",
+    "url": "{{ '/' | absolute_url }}",
+    "image": "{{ '/assets/img/mathieu-leonardon.jpg' | absolute_url }}",
+    "worksFor": {
+      "@type": "CollegeOrUniversity",
+      "name": "IMT Atlantique",
+      "url": "https://www.imt-atlantique.fr"
+    },
+    "memberOf": [
+      { "@type": "ResearchOrganization", "name": "Lab-STICC", "url": "https://labsticc.fr" },
+      { "@type": "ResearchOrganization", "name": "BRAIN", "url": "https://brain-bzh.github.io" }
+    ],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=ZqWCKuwAAAAJ",
+      "https://github.com/bonben",
+      "https://www.researchgate.net/profile/Mathieu_Leonardon",
+      "https://cv.hal.science/mathieu-leonardon"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  {% include brain-header.liquid %}
+  <main id="main">
+    <section class="hero hero-person wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Associate Professor in Electronics · HDR</p>
+        <h1 class="hero-title"><span>Mathieu</span><span>Léonardon</span></h1>
+        <p class="hero-intro">My research interests include software and hardware implementations of signal processing
+          algorithms.</p>
+        <p class="hero-affiliation"><a href="https://www.imt-atlantique.fr/en">IMT Atlantique</a> ·
+          <a href="https://labsticc.fr/en">Lab-STICC</a> · <a href="https://brain-bzh.github.io">BRAIN team</a> · Brest, France</p>
+        <div class="hero-actions"><a class="button" href="#publications">Selected work <span
+              aria-hidden="true">↘</span></a><a class="text-link" href="{{ '/publications/' | relative_url }}">All
+            publications <span aria-hidden="true">↗</span></a><a class="text-link" href="{{ '/assets/files/cv-leonardon.pdf' | relative_url }}">Curriculum vitae <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="hero-portrait">
+        <img src="{{ '/assets/img/mathieu-leonardon.jpg' | relative_url }}" alt="Portrait of Mathieu Léonardon"
+          width="720" height="960">
+      </div>
+    </section>
+
+    <!-- 01 / ABOUT -->
+    <section class="about section wrap reveal-section" id="about">
+      <div class="section-side">
+        <h2>Biography</h2>
+      </div>
+      <div class="section-content">
+        <p class="section-lead">I conduct research at the IMT Atlantique in Brest on hardware and software
+          implementations of signal processing and AI algorithms. I teach computer engineering and digital
+          electronics.</p>
+        <p>My PhD thesis focused on the implementation of polar codes decoders. I proposed the fastest software
+          implementation of the Adaptive SC List decoding algorithm to date. This implementation is integrated in the
+          <a href="https://aff3ct.github.io">AFF3CT</a> toolbox to which I actively contribute.</p>
+        <p>I currently focus on efficient hardware and software implementations of Neural Networks, aiming at low
+          latency and energy efficiency, through multiple industrial collaborations, and as the coordinator of a JCJC
+          ANR project, <a
+            href="https://www.imt-atlantique.fr/fr/recherche-innovation/collaborer/projet/proprunn">ProPruNN</a>. We
+          also recently won the <a href="https://www.openhw.eu/2023-results-gallery">AMD Open Hardware Competition</a>
+          with the <a href="https://github.com/brain-bzh/PEFSL">PEFSL project</a>, a pipeline for the training,
+          compilation, hardware synthesis and deployment of a few-shot learning application on an FPGA SoC. I am also
+          part of the organizing committee of the <a href="https://sips2026.org">IEEE International Workshop on Signal
+            Processing Systems (SiPS 2026)</a>, which will be held in Bordeaux.</p>
+        <div class="themes facts">
+          <article class="theme-card">
+            <h3>Interests</h3>
+            <ul>
+              <li>Neural Networks Compression</li>
+              <li>Embedded Electronics</li>
+              <li>Channel Coding</li>
+              <li>HPC</li>
+            </ul>
+          </article>
+          <article class="theme-card">
+            <h3>Education</h3>
+            <ul>
+              <li>HDR, Université de Bretagne Occidentale <small>2026</small></li>
+              <li>PhD in Electronics, Polytechnique Montréal <small>2018</small></li>
+              <li>PhD in Electronics, University of Bordeaux <small>2018</small></li>
+              <li>MEng in Embedded Electronics, Enseirb-Matmeca, Bordeaux INP <small>2015</small></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / PROJECTS -->
+    <section class="projects-section reveal-section" id="projects">
+      <div class="wrap section">
+        <div class="section-side">
+          <h2>Projects</h2>
+        </div>
+        <div class="section-content">
+          <article class="project-feature project-aff3ct">
+            <div class="project-copy">
+              <h3>AFF3CT</h3>
+              <p class="project-tagline">A Fast Forward Error Correction Toolbox</p>
+              <p>Simulate <strong>high-throughput</strong> communication chains.</p>
+              <p class="project-summary">AFF3CT is an Open-source software (MIT license) dedicated to the Forward Error
+                Correction (FEC or channel coding) simulations. A particular emphasis is given to the simulation
+                throughput performance (hundreds of Mb/s on today's CPUs) and the portability of the code.</p>
+              <div class="project-links"><a href="https://github.com/aff3ct/aff3ct">Source code on GitHub ↗</a><a
+                  href="https://aff3ct.github.io/">Website ↗</a><a
+                  href="https://github.com/aff3ct/aff3ct/releases/">Latest release ↗</a></div>
+            </div>
+            <div class="project-media"><img src="{{ '/assets/img/projects/aff3ct.png' | relative_url }}"
+                alt="Simulation throughput of AFF3CT on several multicore CPUs" width="1453" height="931"
+                loading="lazy"></div>
+          </article>
+          <article class="project-feature project-pefsl">
+            <div class="project-copy">
+              <h3>PEFSL</h3>
+              <p class="project-tagline">A Pipeline for Embedded Few-Shot Learning</p>
+              <p class="project-summary">A modular pipeline for the training, compilation, hardware synthesis and
+                deployment of a few-shot learning application on an FPGA SoC.</p>
+              <div class="project-links"><a href="https://github.com/brain-bzh/PEFSL">Source code on GitHub ↗</a></div>
+            </div>
+            <div class="project-media project-media-photo"><img src="{{ '/assets/img/projects/pefsl.png' | relative_url }}"
+                alt="PEFSL demonstration: few-shot classification of a mug on an FPGA board" width="787" height="530"
+                loading="lazy"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / SELECTED WORK -->
+    <section class="work-section reveal-section" id="publications">
+      <div class="wrap section">
+        <div class="section-side">
+          <h2>Selected publications</h2>
+          <a class="text-link" href="{{ '/publications/' | relative_url }}">All publications <span
+              aria-hidden="true">↗</span></a>
+        </div>
+        <div class="section-content papers">
+          <article class="paper">
+            <div class="paper-meta"><span class="venue-pill">TMLR 2026</span></div>
+            <h3><a href="https://imt-atlantique.hal.science/hal-05647847">Insights From a Data- and Space-Agnostic
+                Approach to Zero-Cost Proxies <span aria-hidden="true">↗</span></a></h3>
+            <p>Disentangling architectural topology from input data in zero-cost Neural Architecture Search proxies to
+              enable rapid hardware-aware model discovery.</p>
+            <p class="authors">Timotée Ly-Manson, Mathieu Léonardon, Abdeldjalil Aïssa-El-Bey</p>
+            <div class="paper-links"><a
+                href="https://imt-atlantique.hal.science/hal-05647847v1/file/PARADIS_camera_ready.pdf">PDF ↗</a><a
+                href="https://imt-atlantique.hal.science/hal-05647847">HAL ↗</a></div>
+          </article>
+          <article class="paper">
+            <div class="paper-meta"><span class="venue-pill">ISCAS 2024</span></div>
+            <h3><a href="https://hal.science/hal-04559365">PEFSL: A deployment Pipeline for Embedded Few-Shot Learning
+                on a FPGA SoC <span aria-hidden="true">↗</span></a></h3>
+            <p>An open-source pipeline covering training, compilation, hardware synthesis and deployment of a few-shot
+              learning application on an FPGA SoC.</p>
+            <p class="authors">Lucas Grativol, Lubin Gauthier, Mathieu Léonardon, Jérémy Morlier, Antoine
+              Lavrard-Meyer, Guillaume Muller, Virginie Fresse, Matthieu Arzel</p>
+            <div class="paper-links"><a href="https://doi.org/10.1109/ISCAS58744.2024.10557995">Paper ↗</a><a
+                href="https://arxiv.org/abs/2404.19354">arXiv ↗</a><a href="https://github.com/brain-bzh/PEFSL">Code
+                ↗</a></div>
+          </article>
+          <article class="paper">
+            <div class="paper-meta"><span class="venue-pill">JOURNAL OF IMAGING 2022</span></div>
+            <h3><a href="https://hal.science/hal-03675138">Rethinking Weight Decay for Efficient Neural Network
+                Pruning <span aria-hidden="true">↗</span></a></h3>
+            <p>Selective Weight Decay: pruning a network continuously during training through a targeted
+              regularization of the weights to be removed.</p>
+            <p class="authors">Hugo Tessier, Vincent Gripon, Mathieu Léonardon, Matthieu Arzel, Thomas Hannagan, David
+              Bertrand</p>
+            <div class="paper-links"><a href="https://doi.org/10.3390/jimaging8030064">Paper ↗</a><a
+                href="https://hal.science/hal-03675138">HAL ↗</a></div>
+          </article>
+          <article class="paper">
+            <div class="paper-meta"><span class="venue-pill">SOFTWAREX 2019</span></div>
+            <h3><a href="https://inria.hal.science/hal-02358306">AFF3CT: A Fast Forward Error Correction Toolbox! <span
+                  aria-hidden="true">↗</span></a></h3>
+            <p>The reference article of the AFF3CT toolbox: fast simulation and software implementation of forward
+              error correction codes.</p>
+            <p class="authors">Adrien Cassagne, Olivier Hartmann, Mathieu Léonardon, Kun He, Camille Leroux, Romain
+              Tajan, Olivier Aumage, Denis Barthou, Thibaud Tonnellier, Vincent Pignoly, Bertrand Le Gal, Christophe
+              Jégo</p>
+            <div class="paper-links"><a href="https://doi.org/10.1016/j.softx.2019.100345">Paper ↗</a><a
+                href="https://github.com/aff3ct/aff3ct">Code ↗</a></div>
+          </article>
+          <article class="paper">
+            <div class="paper-meta"><span class="venue-pill">JSPS 2019</span></div>
+            <h3><a href="https://inria.hal.science/hal-01987848">Fast and Flexible Software Polar List Decoders <span
+                  aria-hidden="true">↗</span></a></h3>
+            <p>Generic, flexible and fast software implementations of Successive Cancellation List decoders for polar
+              codes, including the adaptive variant.</p>
+            <p class="authors">Mathieu Léonardon, Adrien Cassagne, Camille Leroux, Christophe Jégo, Louis-Philippe
+              Hamelin, Yvon Savaria</p>
+            <div class="paper-links"><a href="https://doi.org/10.1007/s11265-018-1430-3">Paper ↗</a><a
+                href="https://inria.hal.science/hal-01987848">HAL ↗</a></div>
+          </article>
+          <article class="paper">
+            <div class="paper-meta"><span class="venue-pill">ISTC 2018</span></div>
+            <h3><a href="https://hal.science/hal-03291077">Transport Triggered Polar Decoders <span
+                  aria-hidden="true">↗</span></a></h3>
+            <p>A programmable processor based on the Transport Triggered Architecture, specialized for the decoding of
+              polar codes.</p>
+            <p class="authors">Mathieu Léonardon, Camille Leroux, Pekka Jääskeläinen, Christophe Jégo, Yvon Savaria</p>
+            <div class="paper-links"><a href="https://hal.science/hal-03291077">HAL ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / PHD STUDENTS -->
+    <section class="people-section reveal-section" id="students">
+      <div class="wrap section">
+        <div class="section-side">
+          <h2>PhD students</h2>
+        </div>
+        <div class="section-content">
+          <h3 class="phd-title">Current</h3>
+          <ul class="phd-list">
+            {% for s in site.data.phd.current %}
+            <li class="phd-item">
+              <div class="phd-head">
+                <span class="phd-name">{{ s.name | escape }} <small>since {{ s.since }}</small></span>
+                <span class="person-actions">
+                  {% if s.thesis %}<a class="person-icon-link" href="https://theses.fr/{{ s.thesis }}" target="_blank" rel="noopener noreferrer" title="Thesis of {{ s.name | escape }} on theses.fr" aria-label="Thesis of {{ s.name | escape }} on theses.fr"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /><line x1="16" y1="13" x2="8" y2="13" /><line x1="16" y1="17" x2="8" y2="17" /><line x1="10" y1="9" x2="8" y2="9" /></svg></a>{% endif %}
+                  {% if s.linkedin %}<a class="person-icon-link" href="{{ s.linkedin }}" target="_blank" rel="noopener noreferrer" title="LinkedIn of {{ s.name | escape }}" aria-label="LinkedIn profile of {{ s.name | escape }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg></a>{% endif %}
+                  {% if s.scholar %}<a class="person-icon-link" href="{{ s.scholar }}" target="_blank" rel="noopener noreferrer" title="Google Scholar of {{ s.name | escape }}" aria-label="Google Scholar profile for {{ s.name | escape }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z" /><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5" /></svg></a>{% endif %}
+                </span>
+              </div>
+              {% if s.title %}<p class="phd-thesis">{{ s.title | escape }}</p>{% endif %}
+              {% if s.with %}<p class="phd-with">{{ s.with | escape }}</p>{% endif %}
+            </li>
+            {% endfor %}
+          </ul>
+          <h3 class="phd-title">Former</h3>
+          <ul class="phd-list">
+            {% for s in site.data.phd.past %}
+            <li class="phd-item">
+              <div class="phd-head">
+                <span class="phd-name">{{ s.name | escape }} <small>PhD {{ s.defended }}</small></span>
+                <span class="person-actions">
+                  {% if s.thesis %}<a class="person-icon-link" href="https://theses.fr/{{ s.thesis }}" target="_blank" rel="noopener noreferrer" title="Thesis of {{ s.name | escape }} on theses.fr" aria-label="Thesis of {{ s.name | escape }} on theses.fr"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /><line x1="16" y1="13" x2="8" y2="13" /><line x1="16" y1="17" x2="8" y2="17" /><line x1="10" y1="9" x2="8" y2="9" /></svg></a>{% endif %}
+                  {% if s.linkedin %}<a class="person-icon-link" href="{{ s.linkedin }}" target="_blank" rel="noopener noreferrer" title="LinkedIn of {{ s.name | escape }}" aria-label="LinkedIn profile of {{ s.name | escape }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg></a>{% endif %}
+                  {% if s.scholar %}<a class="person-icon-link" href="{{ s.scholar }}" target="_blank" rel="noopener noreferrer" title="Google Scholar of {{ s.name | escape }}" aria-label="Google Scholar profile for {{ s.name | escape }}"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z" /><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5" /></svg></a>{% endif %}
+                </span>
+              </div>
+              {% if s.title %}<p class="phd-thesis">{{ s.title | escape }}</p>{% endif %}
+              {% if s.with %}<p class="phd-with">{{ s.with | escape }}</p>{% endif %}
+            </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / HDR -->
+    <section class="hdr-section reveal-section" id="hdr">
+      <div class="wrap section">
+        <div class="section-side">
+          <h2>Habilitation</h2>
+        </div>
+        <div class="section-content">
+          <p class="section-lead">Sobriety through Co-design in Deep Learning and Digital Communications</p>
+          <p>Habilitation à Diriger des Recherches, Université de Bretagne Occidentale, 2026. The manuscript covers
+            my work on digital communication algorithms on programmable architectures (polar decoders, AFF3CT), on deep
+            learning for embedded targets (compression, FPGA and microcontroller deployment), and my research
+            perspectives on automated hardware-software co-design.</p>
+          <p class="hdr-jury">Reviewers: Bertrand Le Gal, Frédéric Pétrot, Andrea Pinna. Examiners: Steven Derrien,
+            Catherine Dezan.</p>
+          <div class="contact-links hdr-links">
+            <a class="contact-card-link" href="{{ '/assets/files/hdr-leonardon-manuscript.pdf' | relative_url }}">
+              <span class="contact-link-title">Manuscript <span>↗</span></span>
+              <small>PDF · 99 pages</small>
+            </a>
+            <a class="contact-card-link" href="{{ '/assets/files/hdr-leonardon-slides.pdf' | relative_url }}">
+              <span class="contact-link-title">Defense slides <span>↗</span></span>
+              <small>PDF · 49 slides</small>
+            </a>
+            <a class="contact-card-link"
+              href="https://docs.google.com/presentation/d/1PBiYn2xJk4mEfsnavS9WU6-o0LrNpfpolS3k-idKrOc/edit?usp=sharing">
+              <span class="contact-link-title">Slides online <span>↗</span></span>
+              <small>Google Slides</small>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / CONTACT -->
+    <section class="contact reveal-section" id="connect">
+      <div class="contact-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 160" fill="none" preserveAspectRatio="none">
+          <path d="M0 96 C 320 24, 640 148, 960 76 C 1180 28, 1320 92, 1440 64" stroke="currentColor" stroke-width="1.5"
+            stroke-opacity="0.18" />
+          <path d="M0 124 C 380 56, 720 156, 1080 88 C 1260 54, 1360 110, 1440 92" stroke="currentColor"
+            stroke-width="1" stroke-opacity="0.12" stroke-dasharray="4 6" />
+        </svg>
+      </div>
+      <div class="wrap contact-inner">
+        <div>
+          <h2>Contact</h2>
+        </div>
+        <div>
+          <p>IMT Atlantique, 655 Avenue du Technopôle, 29280 Plouzané, France.<br>Enter Building K2 and take the stairs
+            to Office K2 216A. Phone: +33 2 29 00 13 84.</p>
+          <div class="contact-links">
+            <a class="contact-card-link" href="mailto:mathieu.leonardon@imt-atlantique.fr">
+              <span class="contact-link-title">Email <span>↗</span></span>
+              <small>mathieu.leonardon@imt-atlantique.fr</small>
+            </a>
+            <a class="contact-card-link" href="{{ '/assets/files/cv-leonardon.pdf' | relative_url }}">
+              <span class="contact-link-title">Curriculum vitae <span>↗</span></span>
+              <small>PDF · <object><a href="{{ '/assets/files/cv-leonardon-fr.pdf' | relative_url }}">version française</a></object></small>
+            </a>
+            <a class="contact-card-link" href="https://scholar.google.com/citations?user=ZqWCKuwAAAAJ&amp;hl=en">
+              <span class="contact-link-title">Google Scholar <span>↗</span></span>
+              <small>Citations</small>
+            </a>
+            <a class="contact-card-link" href="https://github.com/bonben">
+              <span class="contact-link-title">GitHub <span>↗</span></span>
+              <small>Open-source code</small>
+            </a>
+            <a class="contact-card-link" href="https://www.researchgate.net/profile/Mathieu_Leonardon">
+              <span class="contact-link-title">ResearchGate <span>↗</span></span>
+              <small>Profile</small>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  {% include brain-footer.liquid %}
+</body>
+
+</html>

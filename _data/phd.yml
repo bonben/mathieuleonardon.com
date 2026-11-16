@@ -1,0 +1,65 @@
+# PhD students (co-)supervised. Titles, dates and directors as registered on theses.fr.
+# Optional fields: thesis (theses.fr identifier), with (partners), scholar, linkedin, note.
+current:
+  - name: Tévchhorpoan Khieu
+    since: 2026
+    title: Architecture matérielle à précision mixte efficace pour réseau Transformer quantifiés en faible précision
+    thesis: s445237
+  - name: Arthur Gaudard
+    since: 2026
+    title: Conception conjointe de couches d'attention de LLM et de leur accélérateur matériel
+    with: PEPR IA CAMELIA (ANR) · with Matthieu Arzel
+    thesis: s432898
+  - name: Kaiteng Jiang
+    since: 2025
+    title: Synthèse et édition musicale pour jeux vidéo avec ressources limitées
+    with: Sony (SEED COFUND) · with Nicolas Farrugia and Axel Marmoret
+    thesis: s422020
+  - name: Elise Lagarde
+    since: 2025
+    with: CIFRE with Arkane · with Télécom Paris
+  - name: Jérémy Morlier
+    since: 2023
+    title: "Co design de réseaux de neurones et de leur architecture : une approche comparée"
+    with: ANR JCJC ProPruNN · with Vincent Gripon
+    thesis: s386445
+    scholar: https://scholar.google.com/citations?user=oWRu5csAAAAJ
+  - name: Ismail Amessegher
+    since: 2022
+    title: Co-conception de modèles profonds de détection d'objet et d'architectures FPGA pour la vision événementielle embarquée à très faible latence
+    with: with Matthieu Arzel and Jean-Philippe Diguet
+    thesis: s363694
+past:
+  - name: Karl La Grassa
+    defended: 2026
+    title: "Du langage au matériel : une gestion de trafic flexible en P4"
+    with: Joint PhD with Polytechnique Montréal · with Matthieu Arzel and Jean Pierre David
+    thesis: 2026IMTA0538
+    linkedin: https://www.linkedin.com/in/klagrassa/
+  - name: Timotée Ly-Manson
+    defended: 2026
+    title: Approches Frugales pour la Recherche Automatique d'Architectures Neuronales
+    with: with Abdeldjalil Aïssa-El-Bey · collaboration with Sony Stuttgart
+    thesis: s363966
+    linkedin: https://www.linkedin.com/in/timot%C3%A9e-ly-manson-3a3267155/
+  - name: Hugo Le Blevec
+    defended: 2024
+    title: Joint design of deep neural networks and FPGA dataflow architectures for semantic segmentation in autonomous vehicles
+    with: with Matthieu Arzel
+    thesis: 2024IMTA0445
+    scholar: https://scholar.google.com/citations?user=GJwQip0AAAAJ
+    linkedin: https://www.linkedin.com/in/hugo-le-blevec/
+  - name: Lucas Grativol Ribeiro
+    defended: 2024
+    title: Neural network compression in the context of federated learning and edge devices
+    with: with Matthieu Arzel, Virginie Fresse (Télécom Saint-Étienne) and Guillaume Muller (Mines Saint-Étienne)
+    thesis: 2024IMTA0444
+    scholar: https://scholar.google.com/citations?user=Pf65x3EAAAAJ
+    linkedin: https://www.linkedin.com/in/lucas-grativol-ribeiro/
+  - name: Hugo Tessier
+    defended: 2023
+    title: Convolutional neural networks pruning and its application to embedded vision systems
+    with: CIFRE with Stellantis · with Vincent Gripon and Matthieu Arzel
+    thesis: 2023IMTA0350
+    scholar: https://scholar.google.com/citations?user=RiBJSEQAAAAJ
+    linkedin: https://www.linkedin.com/in/hugo-tessier-602aab200/

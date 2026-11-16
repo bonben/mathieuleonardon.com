@@ -1,0 +1,820 @@
+[
+  {
+    "title_s": [
+      "Compression de réseaux de neurones pour l'apprentissage fédéré"
+    ],
+    "conferenceTitle_s": "GRETSI 2023 : XXIXème Colloque Francophone de Traitement du Signal et des Images",
+    "authFullName_s": [
+      "Lucas Grativol",
+      "Mathieu Leonardon",
+      "Guillaume Muller",
+      "Virginie Fresse",
+      "Matthieu Arzel"
+    ],
+    "halId_s": "emse-04217775",
+    "uri_s": "https://hal-emse.ccsd.cnrs.fr/emse-04217775v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2023
+  },
+  {
+    "title_s": [
+      "AFF3CT : Un environnement de simulation pour le codage de canal"
+    ],
+    "conferenceTitle_s": "Le 12ème Colloque du GDR SoC/SiP",
+    "authFullName_s": [
+      "Adrien Cassagne",
+      "Mathieu Leonardon",
+      "Olivier Hartmann",
+      "Thibaud Tonnellier",
+      "Guillaume Delbergue",
+      "Valentin Giraud",
+      "Camille Leroux",
+      "Romain Tajan",
+      "Bertrand Le Gal",
+      "Christophe Jego",
+      "Olivier Aumage",
+      "Denis Barthou"
+    ],
+    "halId_s": "hal-01965629",
+    "uri_s": "https://hal.science/hal-01965629v1",
+    "docType_s": "POSTER",
+    "doiId_s": "10.13140/RG.2.2.13492.91520",
+    "producedDateY_i": 2017
+  },
+  {
+    "title_s": [
+      "Fast Simulation and Prototyping with AFF3CT"
+    ],
+    "conferenceTitle_s": "The 20th International Workshop on Signal Processing Systems (SiPS 2017)",
+    "authFullName_s": [
+      "Adrien Cassagne",
+      "Olivier Hartmann",
+      "Mathieu Leonardon",
+      "Thibaud Tonnellier",
+      "Guillaume Delbergue",
+      "Camille Leroux",
+      "Romain Tajan",
+      "Bertrand Le Gal",
+      "Christophe Jego",
+      "Olivier Aumage",
+      "Denis Barthou"
+    ],
+    "halId_s": "hal-01965633",
+    "uri_s": "https://hal.science/hal-01965633v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.13140/RG.2.2.10295.42409/1",
+    "producedDateY_i": 2017
+  },
+  {
+    "title_s": [
+      "Toward High-Performance Implementation of 5G SCMA Algorithms"
+    ],
+    "journalTitle_s": "IEEE Access",
+    "authFullName_s": [
+      "Alireza Ghaffari",
+      "Mathieu Leonardon",
+      "Adrien Cassagne",
+      "Camille Leroux",
+      "Yvon Savaria"
+    ],
+    "halId_s": "hal-01977885",
+    "uri_s": "https://hal.science/hal-01977885v1",
+    "docType_s": "ART",
+    "doiId_s": "10.1109/ACCESS.2019.2891597",
+    "producedDateY_i": 2019
+  },
+  {
+    "title_s": [
+      "Custom Low Power Processor for Polar Decoding"
+    ],
+    "conferenceTitle_s": "IEEE International Symposium on Circuits & Systems (ISCAS)",
+    "authFullName_s": [
+      "Mathieu Leonardon",
+      "Camille Leroux",
+      "David Binet",
+      "J. M Pierre Langlois",
+      "Christophe Jego",
+      "Yvon Savaria"
+    ],
+    "halId_s": "hal-01978830",
+    "uri_s": "https://hal.science/hal-01978830v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2018
+  },
+  {
+    "title_s": [
+      "Fast and Flexible Software Polar List Decoders"
+    ],
+    "journalTitle_s": "Journal of Signal Processing Systems",
+    "authFullName_s": [
+      "Mathieu Leonardon",
+      "Adrien Cassagne",
+      "Camille Leroux",
+      "Christophe Jego",
+      "Louis-Philippe Hamelin",
+      "Yvon Savaria"
+    ],
+    "halId_s": "hal-01987848",
+    "uri_s": "https://inria.hal.science/hal-01987848v1",
+    "docType_s": "ART",
+    "doiId_s": "10.1007/s11265-018-1430-3",
+    "producedDateY_i": 2019
+  },
+  {
+    "title_s": [
+      "AFF3CT: A Fast Forward Error Correction Toolbox!"
+    ],
+    "journalTitle_s": "SoftwareX",
+    "authFullName_s": [
+      "Adrien Cassagne",
+      "Olivier Hartmann",
+      "Mathieu Leonardon",
+      "Kun He",
+      "Camille Leroux",
+      "Romain Tajan",
+      "Olivier Aumage",
+      "Denis Barthou",
+      "Thibaud Tonnellier",
+      "Vincent Pignoly",
+      "Bertrand Le Gal",
+      "Christophe Jego"
+    ],
+    "halId_s": "hal-02358306",
+    "uri_s": "https://inria.hal.science/hal-02358306v1",
+    "docType_s": "ART",
+    "doiId_s": "10.1016/j.softx.2019.100345",
+    "producedDateY_i": 2019
+  },
+  {
+    "title_s": [
+      "Using Deep Neural Networks to Predict and Improve the Performance of Polar Codes"
+    ],
+    "conferenceTitle_s": "ISTC 2021: 11th IEEE International Symposium on Topics in Coding",
+    "authFullName_s": [
+      "Mathieu Leonardon",
+      "Vincent Gripon"
+    ],
+    "halId_s": "hal-03291030",
+    "uri_s": "https://hal.science/hal-03291030v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/ISTC49272.2021.9594059",
+    "arxivId_s": "2105.04922",
+    "producedDateY_i": 2021
+  },
+  {
+    "title_s": [
+      "Transport Triggered Polar Decoders"
+    ],
+    "conferenceTitle_s": "2018 IEEE 10th International Symposium on Turbo Codes & Iterative Information Processing (ISTC)",
+    "authFullName_s": [
+      "Mathieu Leonardon",
+      "Camille Leroux",
+      "Pekka Jaaskelainen",
+      "Christophe Jego",
+      "Yvon Savaria"
+    ],
+    "halId_s": "hal-03291077",
+    "uri_s": "https://hal.science/hal-03291077v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/ISTC.2018.8625310",
+    "producedDateY_i": 2018
+  },
+  {
+    "title_s": [
+      "A Flexible and Portable Real-time DVB-S2 Transceiver using Multicore and SIMD CPUs"
+    ],
+    "conferenceTitle_s": "The 11th IEEE International Symposium on Topics in Coding (ISTC 2021)",
+    "authFullName_s": [
+      "Adrien Cassagne",
+      "Mathieu Leonardon",
+      "Romain Tajan",
+      "Camille Leroux",
+      "Christophe Jégo",
+      "Olivier Aumage",
+      "Denis Barthou"
+    ],
+    "halId_s": "hal-03336450",
+    "uri_s": "https://hal.science/hal-03336450v2",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/ISTC49272.2021.9594063",
+    "producedDateY_i": 2021
+  },
+  {
+    "title_s": [
+      "MOL-based In-Memory Computing of Binary Neural Networks"
+    ],
+    "journalTitle_s": "IEEE Transactions on Very Large Scale Integration (VLSI) Systems",
+    "authFullName_s": [
+      "Khaled Alhaj Ali",
+      "Amer Baghdadi",
+      "Elsa Dupraz",
+      "Mathieu Léonardon",
+      "Mostafa Rizk",
+      "Jean-Philippe Diguet"
+    ],
+    "halId_s": "hal-03659297",
+    "uri_s": "https://imt-atlantique.hal.science/hal-03659297v1",
+    "docType_s": "ART",
+    "doiId_s": "10.1109/TVLSI.2022.3163233",
+    "producedDateY_i": 2022
+  },
+  {
+    "title_s": [
+      "Rethinking Weight Decay for Efficient Neural Network Pruning"
+    ],
+    "journalTitle_s": "Journal of Imaging",
+    "authFullName_s": [
+      "Hugo Tessier",
+      "Vincent Gripon",
+      "Mathieu Leonardon",
+      "Matthieu Arzel",
+      "Thomas Hannagan",
+      "David Bertrand"
+    ],
+    "halId_s": "hal-03675138",
+    "uri_s": "https://hal.science/hal-03675138v1",
+    "docType_s": "ART",
+    "doiId_s": "10.3390/jimaging8030064",
+    "producedDateY_i": 2022
+  },
+  {
+    "title_s": [
+      "Élagage de réseaux profond de neurones par dégradation sélective des pondérations"
+    ],
+    "conferenceTitle_s": "GRETSI 2022 : 28ème colloque du Groupement de Recherche en Traitement du Signal et des Images",
+    "authFullName_s": [
+      "Hugo Tessier",
+      "Vincent Gripon",
+      "Mathieu Léonardon",
+      "Matthieu Arzel",
+      "Thomas Hannagan",
+      "David Bertrand"
+    ],
+    "halId_s": "hal-03695958",
+    "uri_s": "https://hal.science/hal-03695958v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2022
+  },
+  {
+    "title_s": [
+      "Investigating the Not-So-Obvious Effects of Structured Pruning"
+    ],
+    "conferenceTitle_s": "ICML 2022 - Hardware-aware efficient training (HAET)",
+    "authFullName_s": [
+      "Hugo Tessier",
+      "Vincent Gripon",
+      "Mathieu Léonardon",
+      "Matthieu Arzel",
+      "David Bertrand",
+      "Thomas Hannagan"
+    ],
+    "halId_s": "hal-03706472",
+    "uri_s": "https://hal.science/hal-03706472v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2022
+  },
+  {
+    "title_s": [
+      "Improving performance of SCMA MPA decoders using estimation of conditional probabilities"
+    ],
+    "conferenceTitle_s": "2017 15th IEEE International New Circuits and Systems Conference (NEWCAS)",
+    "authFullName_s": [
+      "Alireza Ghaffari",
+      "Mathieu Leonardon",
+      "Yvon Savaria",
+      "Christophe Jego",
+      "Camille Leroux"
+    ],
+    "halId_s": "hal-03762203",
+    "uri_s": "https://hal.science/hal-03762203v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/NEWCAS.2017.8010095",
+    "producedDateY_i": 2017
+  },
+  {
+    "title_s": [
+      "Leveraging Structured Pruning of Convolutional Neural Networks"
+    ],
+    "conferenceTitle_s": "SiPS 2022: IEEE Workshop on Signal Processing Systems",
+    "authFullName_s": [
+      "Hugo Tessier",
+      "Vincent Gripon",
+      "Mathieu Leonardon",
+      "Matthieu Arzel",
+      "David Bertrand",
+      "Thomas Hannagan"
+    ],
+    "halId_s": "hal-03767634",
+    "uri_s": "https://hal.science/hal-03767634v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/SiPS55645.2022.9919253",
+    "arxivId_s": "2206.06247",
+    "producedDateY_i": 2022
+  },
+  {
+    "title_s": [
+      "Energy Consumption Analysis of pruned Semantic Segmentation Networks on an Embedded GPU"
+    ],
+    "conferenceTitle_s": "SYSINT 2022: International Conference on System-Integrated Intelligence",
+    "authFullName_s": [
+      "Hugo Tessier",
+      "Vincent Gripon",
+      "Mathieu Léonardon",
+      "Matthieu Arzel",
+      "David Bertrand",
+      "Thomas Hannagan"
+    ],
+    "halId_s": "hal-03767636",
+    "uri_s": "https://hal.science/hal-03767636v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1007/978-3-031-16281-7_52",
+    "arxivId_s": "2206.06255",
+    "producedDateY_i": 2022
+  },
+  {
+    "title_s": [
+      "Inter-Operability of Compression Techniques for Efficient Deployment of CNNs on Microcontrollers"
+    ],
+    "conferenceTitle_s": "SYSINT 2022: International Conference on System-Integrated Intelligence",
+    "authFullName_s": [
+      "Hamoud Younes",
+      "Hugo Le Blevec",
+      "Mathieu Léonardon",
+      "Vincent Gripon"
+    ],
+    "halId_s": "hal-03850858",
+    "uri_s": "https://hal.science/hal-03850858v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1007/978-3-031-16281-7_51",
+    "producedDateY_i": 2022
+  },
+  {
+    "title_s": [
+      "DeepGEMM: Accelerated Ultra Low-Precision Inference on CPU Architectures using Lookup Tables"
+    ],
+    "conferenceTitle_s": "CVPRW 2023: IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops",
+    "authFullName_s": [
+      "Darshan C Ganji",
+      "Saad Ashfaq",
+      "Ehsan Saaboori",
+      "Sudhakar Sah",
+      "Saptarshi Mitra",
+      "Mohammadhossein Askarihemmat",
+      "Alexander Hoffmann",
+      "Ahmed Hassanien",
+      "Mathieu Leonardon"
+    ],
+    "halId_s": "hal-04082069",
+    "uri_s": "https://hal.science/hal-04082069v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/CVPRW59228.2023.00491",
+    "arxivId_s": "2304.09049",
+    "producedDateY_i": 2023
+  },
+  {
+    "title_s": [
+      "Federated learning compression designed for lightweight communications"
+    ],
+    "conferenceTitle_s": "ICECS 2023: IEEE 30th International Conference on Electronics, Circuits and Systems",
+    "authFullName_s": [
+      "Lucas Grativol",
+      "Mathieu Leonardon",
+      "Guillaume Muller",
+      "Virginie Fresse",
+      "Matthieu Arzel"
+    ],
+    "halId_s": "hal-04251969",
+    "uri_s": "https://hal.science/hal-04251969v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/ICECS58634.2023.10382717",
+    "arxivId_s": "2310.14693",
+    "producedDateY_i": 2023
+  },
+  {
+    "title_s": [
+      "Compression Study on Federated Learning",
+      "Étude de compression sur l'apprentissage fédéré"
+    ],
+    "conferenceTitle_s": "Assemblée Générale 2023 du GdR ISIS",
+    "authFullName_s": [
+      "Lucas Grativol",
+      "Mathieu Leonardon",
+      "Guillaume Muller",
+      "Virginie Fresse",
+      "Matthieu Arzel"
+    ],
+    "halId_s": "hal-04251991",
+    "uri_s": "https://hal.science/hal-04251991v1",
+    "docType_s": "POSTER",
+    "producedDateY_i": 2023
+  },
+  {
+    "title_s": [
+      "Pipelined Architecture for a Semantic Segmentation Neural Network on FPGA"
+    ],
+    "conferenceTitle_s": "ICECS 2023: IEEE 30th International Conference on Electronics, Circuits and Systems",
+    "authFullName_s": [
+      "Hugo Le Blevec",
+      "Mathieu Léonardon",
+      "Hugo Tessier",
+      "Matthieu Arzel"
+    ],
+    "halId_s": "hal-04262138",
+    "uri_s": "https://hal.science/hal-04262138v2",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/ICECS58634.2023.10382715",
+    "producedDateY_i": 2023
+  },
+  {
+    "title_s": [
+      "PEFSL: A deployment Pipeline for Embedded Few-Shot Learning on a FPGA SoC"
+    ],
+    "conferenceTitle_s": "ISCAS 2024 : IEEE International Symposium on Circuits and Systems",
+    "authFullName_s": [
+      "Lucas Grativol",
+      "Lubin Gauthier",
+      "Mathieu Leonardon",
+      "Jérémy Morlier",
+      "Antoine Lavrard-Meyer",
+      "Guillaume Muller",
+      "Virginie Fresse",
+      "Matthieu Arzel"
+    ],
+    "halId_s": "hal-04559365",
+    "uri_s": "https://hal.science/hal-04559365v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/ISCAS58744.2024.10557995",
+    "arxivId_s": "2404.19354",
+    "producedDateY_i": 2024
+  },
+  {
+    "title_s": [
+      "Analyzing Few-Shot Neural Architecture Search in a Metric-Driven Framework"
+    ],
+    "conferenceTitle_s": "International Conference on Automated Machine Learning AutoML24",
+    "authFullName_s": [
+      "Timotée Ly-Manson",
+      "Mathieu Leonardon",
+      "Abdeldjalil Aissa El Bey",
+      "Ghouti Boukli Hacene",
+      "Lukas Mauch"
+    ],
+    "halId_s": "hal-04576139",
+    "uri_s": "https://imt-atlantique.hal.science/hal-04576139v2",
+    "docType_s": "COMM",
+    "producedDateY_i": 2024
+  },
+  {
+    "title_s": [
+      "FLoCoRA: Federated Learning Compression With Low-Rank Adaptation"
+    ],
+    "conferenceTitle_s": "EUSIPCO 2024: 32nd European Signal Processing Conference",
+    "authFullName_s": [
+      "Lucas Grativol",
+      "Mathieu Leonardon",
+      "Guillaume Muller",
+      "Virginie Fresse",
+      "Matthieu Arzel"
+    ],
+    "halId_s": "hal-04617632",
+    "uri_s": "https://hal.science/hal-04617632v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.23919/EUSIPCO63174.2024.10715461",
+    "arxivId_s": "2406.14082",
+    "producedDateY_i": 2024
+  },
+  {
+    "title_s": [
+      "Co-conception d'un réseau de neurones convolutif de segmentation sémantique et de son architecture matérielle"
+    ],
+    "conferenceTitle_s": "29° Colloque sur le traitement du signal et des images",
+    "authFullName_s": [
+      "Hugo Le Blevec",
+      "Mathieu Leonardon",
+      "Hugo Tessier",
+      "Matthieu Arzel"
+    ],
+    "halId_s": "hal-04705594",
+    "uri_s": "https://hal.science/hal-04705594v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2023
+  },
+  {
+    "title_s": [
+      "Design Environment of Quantization-Aware Edge AI Hardware for Few-Shot Learning"
+    ],
+    "conferenceTitle_s": "2024 IEEE 67th International Midwest Symposium on Circuits and Systems (MWSCAS)",
+    "authFullName_s": [
+      "R. Kanda",
+      "N. Onizawa",
+      "Mathieu Leonardon",
+      "Vincent Gripon",
+      "T. Hanyu"
+    ],
+    "halId_s": "hal-04984380",
+    "uri_s": "https://hal.science/hal-04984380v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/MWSCAS60917.2024.10658789",
+    "arxivId_s": "2602.12295",
+    "producedDateY_i": 2024
+  },
+  {
+    "title_s": [
+      "Input Resolution Downsizing as a Compression Technique for Vision Deep Learning Systems"
+    ],
+    "conferenceTitle_s": "2025 International Joint Conference on Neural Networks (IJCNN)",
+    "authFullName_s": [
+      "Jérémy Morlier",
+      "Mathieu Léonardon",
+      "Vincent Gripon"
+    ],
+    "halId_s": "hal-05097338",
+    "uri_s": "https://imt-atlantique.hal.science/hal-05097338v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/IJCNN64981.2025.11229265",
+    "arxivId_s": "2504.03749",
+    "producedDateY_i": 2025
+  },
+  {
+    "title_s": [
+      "Event Classification of Accelerometer Data for Industrial Package Monitoring with Embedded Deep Learning"
+    ],
+    "conferenceTitle_s": "COMPSAC 2025: IEEE 49th Annual Computers, Software, and Applications Conference",
+    "authFullName_s": [
+      "Manon Renault",
+      "Hamoud Younes",
+      "Hugo Tessier",
+      "Ronan Le Roy",
+      "Bastien Pasdeloup",
+      "Mathieu Leonardon"
+    ],
+    "halId_s": "hal-05097386",
+    "uri_s": "https://imt-atlantique.hal.science/hal-05097386v2",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/COMPSAC65507.2025.00225",
+    "arxivId_s": "2506.05435",
+    "producedDateY_i": 2025
+  },
+  {
+    "title_s": [
+      "Low-Latency Software Polar Encoders and Decoders for Short Blocklengths"
+    ],
+    "conferenceTitle_s": "International Symposium on Topics in Coding (ISTC)",
+    "authFullName_s": [
+      "Mathieu Leonardon",
+      "Mohammed El Houcine Ayoubi",
+      "Adrien Cassagne",
+      "Romain Tajan",
+      "Camille Leroux"
+    ],
+    "halId_s": "hal-05120329",
+    "uri_s": "https://hal.science/hal-05120329v2",
+    "docType_s": "COMM",
+    "doiId_s": "10.48550/arXiv.2507.04734",
+    "arxivId_s": "2507.04734",
+    "producedDateY_i": 2025
+  },
+  {
+    "title_s": [
+      "Bit-Width-Aware Design Environment for Few-Shot Learning on Edge AI Hardware"
+    ],
+    "conferenceTitle_s": "IEEE International Symposium on Circuits and Systems (ISCAS 2025)",
+    "authFullName_s": [
+      "R. Kanda",
+      "Hugo Le Blevec",
+      "N. Onizawa",
+      "Mathieu Leonardon",
+      "Vincent Gripon",
+      "T. Hanyu"
+    ],
+    "halId_s": "hal-05237691",
+    "uri_s": "https://hal.science/hal-05237691v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/ISCAS56072.2025.11044227",
+    "producedDateY_i": 2025
+  },
+  {
+    "title_s": [
+      "Towards Low-Latency Object Detection on Board Reactive Search-and-Rescue Drones"
+    ],
+    "conferenceTitle_s": "IEEE International Symposium on Safety, Security, and Rescue Robotics",
+    "authFullName_s": [
+      "Ismail Amessegher",
+      "Arthur Gaudard",
+      "Kojo Nyamekye Anyinam-Boateng",
+      "Hugo Le Blevec",
+      "Lionel Génevé",
+      "Florian Pouthier",
+      "Mathieu Leonardon",
+      "Hajer Fradi",
+      "Lucia Bergantin",
+      "Panagiotis Papadakis",
+      "Isabelle Fantoni",
+      "Jean-Philippe Diguet",
+      "Matthieu Arzel"
+    ],
+    "halId_s": "hal-05280264",
+    "uri_s": "https://imt-atlantique.hal.science/hal-05280264v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/SSRR68451.2025.11391298",
+    "producedDateY_i": 2025
+  },
+  {
+    "title_s": [
+      "AI4CODE Technical Report - Deliverable D2.1"
+    ],
+    "authFullName_s": [
+      "Raphaël Le Bidan",
+      "Charbel Abdel Nour",
+      "Elsa Dupraz",
+      "Mathieu Leonardon",
+      "Catherine Douillard",
+      "Ahmad Ismail",
+      "Valentin Savin",
+      "Valerian Mannoni",
+      "Joachim Rosseel",
+      "Christophe Jego",
+      "Camille Leroux",
+      "Romain Tajan",
+      "Afaf Alaoui",
+      "Charly Poulliat",
+      "Iryna Andriyanova",
+      "Inbar Fijalkow",
+      "E. Boutillon"
+    ],
+    "halId_s": "hal-05333751",
+    "uri_s": "https://imt-atlantique.hal.science/hal-05333751v1",
+    "docType_s": "REPORT",
+    "producedDateY_i": 2023
+  },
+  {
+    "title_s": [
+      "AI4CODE Technical Report - Deliverable D2.2"
+    ],
+    "authFullName_s": [
+      "Charbel Abdel Nour",
+      "Stefan Weithoffer",
+      "Mathieu Leonardon",
+      "Christophe Jego",
+      "Camille Leroux",
+      "Romain Tajan",
+      "Afaf Alaoui",
+      "Charly Poulliat",
+      "E. Boutillon"
+    ],
+    "halId_s": "hal-05333771",
+    "uri_s": "https://imt-atlantique.hal.science/hal-05333771v1",
+    "docType_s": "REPORT",
+    "producedDateY_i": 2025
+  },
+  {
+    "title_s": [
+      "Réduction de la Résolution comme Technique de Compression pour les Systèmes d'Apprentissage Profond en Vision"
+    ],
+    "conferenceTitle_s": "GRETSI2025",
+    "authFullName_s": [
+      "Jérémy Morlier",
+      "Mathieu Leonardon",
+      "Vincent Gripon"
+    ],
+    "halId_s": "hal-05497988",
+    "uri_s": "https://imt-atlantique.hal.science/hal-05497988v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2025
+  },
+  {
+    "title_s": [
+      "A Prototyping Framework for P4-Programmable Traffic Managers"
+    ],
+    "conferenceTitle_s": "RSP '25: 36th International Workshop on Rapid System Prototyping",
+    "authFullName_s": [
+      "Karl La Grassa",
+      "André Béliveau",
+      "Mathieu Léonardon",
+      "Jean-Pierre David",
+      "Matthieu Arzel",
+      "Yvon Savaria"
+    ],
+    "halId_s": "hal-05525884",
+    "uri_s": "https://hal.science/hal-05525884v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1145/3768617.3770728",
+    "producedDateY_i": 2025
+  },
+  {
+    "title_s": [
+      "MONET: Modeling and Optimization of neural NEtwork Training from Edge to Data Centers IEEE Publication"
+    ],
+    "authFullName_s": [
+      "Jérémy Morlier",
+      "Mathieu Leonardon",
+      "Vincent Gripon"
+    ],
+    "halId_s": "hal-05536855",
+    "uri_s": "https://hal.science/hal-05536855v1",
+    "docType_s": "UNDEFINED",
+    "producedDateY_i": 2026
+  },
+  {
+    "title_s": [
+      "Understanding Few-Shot Neural Architecture Search with Zero-Cost Proxies"
+    ],
+    "conferenceTitle_s": "29ème Colloque Francophone de Traitement du Signal et des Images (GRETSI 2023)",
+    "authFullName_s": [
+      "Timotée Ly-Manson",
+      "Mathieu Leonardon",
+      "Abdeldjalil Aïssa-El-Bey"
+    ],
+    "halId_s": "hal-05543597",
+    "uri_s": "https://hal.science/hal-05543597v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2023
+  },
+  {
+    "title_s": [
+      "Décodeurs de codes polaires déclenchés par transfert de donnée"
+    ],
+    "conferenceTitle_s": "GRETSI",
+    "authFullName_s": [
+      "Mathieu Leonardon",
+      "Camille Leroux",
+      "Pekka Jääskeläinen",
+      "Christophe Jego",
+      "Yvon Savaria"
+    ],
+    "halId_s": "hal-05560302",
+    "uri_s": "https://hal.science/hal-05560302v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2019
+  },
+  {
+    "title_s": [
+      "Distortion-aware STAP adaptive beamforming for robust GNSS anti-jamming in high-dynamics environments"
+    ],
+    "conferenceTitle_s": "European Navigation Conference 2026",
+    "authFullName_s": [
+      "Elise Lagarde",
+      "Fabien Leborgne",
+      "Sarra Abedrrabba",
+      "Norbert Dubroca",
+      "Mathieu Leonardon",
+      "Christophe Roblin",
+      "Jean-Christophe Cousin",
+      "Joan Gomes",
+      "Stephane Oriol"
+    ],
+    "halId_s": "hal-05596986",
+    "uri_s": "https://hal.science/hal-05596986v1",
+    "docType_s": "COMM",
+    "producedDateY_i": 2026
+  },
+  {
+    "title_s": [
+      "Insights From a Data-and Space-Agnostic Approach to Zero-Cost Proxies"
+    ],
+    "journalTitle_s": "Transactions on Machine Learning Research",
+    "authFullName_s": [
+      "Timotée Ly-Manson",
+      "Mathieu Leonardon",
+      "Abdeldjalil Aïssa-El-Bey"
+    ],
+    "halId_s": "hal-05647847",
+    "uri_s": "https://imt-atlantique.hal.science/hal-05647847v1",
+    "docType_s": "ART",
+    "producedDateY_i": 2026
+  },
+  {
+    "title_s": [
+      "Efficient Few-Shot Learning for Edge AI Via Knowledge Distillation on MobileViT"
+    ],
+    "conferenceTitle_s": "ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "authFullName_s": [
+      "Shuhei Tsuyuki",
+      "Reda Bensaid",
+      "Jérémy Morlier",
+      "Mathieu Léonardon",
+      "Naoya Onizawa",
+      "Vincent Gripon",
+      "Takahiro Hanyu"
+    ],
+    "halId_s": "hal-05723362",
+    "uri_s": "https://hal.science/hal-05723362v1",
+    "docType_s": "COMM",
+    "doiId_s": "10.1109/ICASSP55912.2026.11462745",
+    "producedDateY_i": 2026
+  },
+  {
+    "title_s": [
+      "Décodage de codes polaires sur des architectures programmables",
+      "Polar decoding on programmable architectures."
+    ],
+    "authFullName_s": [
+      "Mathieu Leonardon"
+    ],
+    "halId_s": "tel-01997553",
+    "uri_s": "https://theses.hal.science/tel-01997553v1",
+    "docType_s": "THESE",
+    "doiId_s": "10.70675/1b9d5b26zc702z468azbe1az71d3aa9c4cd5",
+    "producedDateY_i": 2018
+  }
+]
