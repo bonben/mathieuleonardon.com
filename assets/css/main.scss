@@ -60,9 +60,7 @@ body { font-family: "DM Sans", sans-serif; }
 
 .brain-brand { display: inline-flex; align-items: center; gap: .5rem; color: #172c37 !important; font-family: "DM Sans", sans-serif; font-size: 1.3rem; font-weight: 700; letter-spacing: -.04em; }
 .brain-brand img { width: 43px; height: 43px; object-fit: contain; transition: transform .3s ease; }
-.brain-brand:hover img { transform: rotate(-5deg) scale(1.05); }
-.brain-brand-dot { color: #078aa6; }
-.navbar-institution { display: inline-flex; background: transparent; align-items: center; }
+.brain-brand:hover img { transform: rotate(-5deg) scale(1.05); }.navbar-institution { display: inline-flex; background: transparent; align-items: center; }
 .navbar-institution img { display: block; width: 135px; height: 44px; object-fit: contain; }
 @media (max-width: 500px) { .navbar-institution img { width: 110px; height: 38px; } .brain-brand img { width: 38px; height: 38px; } }
 
@@ -134,9 +132,7 @@ html[data-theme="dark"] {
 
 html[data-theme="dark"] .publications .title { color: #e8f3f7; }
 html[data-theme="dark"] .brain-brand { color: #e8f3f7 !important; }
-html[data-theme="dark"] .brain-brand img { filter: brightness(1.14) saturate(1.08); }
-html[data-theme="dark"] .brain-brand-dot { color: #4ecfe9; }
-html[data-theme="dark"] .navbar-institution img { filter: invert(1) hue-rotate(180deg) brightness(1.15); }
+html[data-theme="dark"] .brain-brand img { filter: brightness(1.14) saturate(1.08); }html[data-theme="dark"] .navbar-institution img { filter: invert(1) hue-rotate(180deg) brightness(1.15); }
 
 html[data-theme="dark"] .team-group-count { background: #132a38; color: #4ecfe9; border-color: #234759; }
 html[data-theme="dark"] .team-members li { background: rgba(18, 37, 49, 0.82); border-color: #213d4d; color: #e8f3f7; }

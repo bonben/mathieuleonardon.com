@@ -130,11 +130,6 @@ button:focus-visible {
   transform: translateY(-1px);
 }
 
-.wordmark-dot {
-  color: #078aa6;
-  margin-left: 0;
-}
-
 .brain-logo {
   display: block;
   width: 50px;
@@ -1601,10 +1596,6 @@ html[data-theme="dark"] .header-shell.is-scrolled {
   background: rgba(11, 22, 30, 0.94);
   box-shadow: 0 4px 24px rgba(0, 0, 0, 0.38);
   border-bottom-color: #213d4f;
-}
-
-html[data-theme="dark"] .wordmark-dot {
-  color: #4ecfe9;
 }
 
 html[data-theme="dark"] .brain-logo {
