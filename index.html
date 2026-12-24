@@ -29,6 +29,7 @@ permalink: /
   <meta name="twitter:card" content="summary">
 
   {% include brain-head.liquid %}
+  <script src="{{ '/assets/event-camera.js' | relative_url }}" defer></script>
 
   <script type="application/ld+json">
   {
@@ -67,7 +68,7 @@ permalink: /
         <p class="eyebrow">Associate Professor in Electronics · HDR</p>
         <h1 class="hero-title"><span>Mathieu</span><span>Léonardon</span></h1>
         <p class="hero-intro">My research interests include software and hardware implementations of signal processing
-          algorithms.</p>
+          and AI algorithms.</p>
         <p class="hero-affiliation"><a href="https://www.imt-atlantique.fr/en">IMT Atlantique</a> ·
           <a href="https://labsticc.fr/en">Lab-STICC</a> · <a href="https://brain.bzh">BRAIN team</a> · Brest, France</p>
         <div class="hero-actions"><a class="button" href="#publications">Selected work <span
@@ -95,12 +96,9 @@ permalink: /
         <p>I currently focus on efficient hardware and software implementations of Neural Networks, aiming at low
           latency and energy efficiency, through multiple industrial collaborations, and as the coordinator of a JCJC
           ANR project, <a
-            href="https://www.imt-atlantique.fr/fr/recherche-innovation/collaborer/projet/proprunn">ProPruNN</a>. We
-          also recently won the <a href="https://www.openhw.eu/2023-results-gallery">AMD Open Hardware Competition</a>
-          with the <a href="https://github.com/brain-bzh/PEFSL">PEFSL project</a>, a pipeline for the training,
-          compilation, hardware synthesis and deployment of a few-shot learning application on an FPGA SoC. I am also
-          part of the organizing committee of the <a href="https://sips2026.org">IEEE International Workshop on Signal
-            Processing Systems (SiPS 2026)</a>, which will be held in Bordeaux.</p>
+            href="https://www.imt-atlantique.fr/fr/recherche-innovation/collaborer/projet/proprunn">ProPruNN</a>. I was
+          also part of the organizing committee of the <a href="https://sips2026.org">IEEE International Workshop on
+            Signal Processing Systems (SiPS 2026)</a>, held in Bordeaux in November 2026.</p>
         <div class="themes facts">
           <article class="theme-card">
             <h3>Interests</h3>
@@ -147,17 +145,36 @@ permalink: /
                 alt="Simulation throughput of AFF3CT on several multicore CPUs" width="1453" height="931"
                 loading="lazy"></div>
           </article>
-          <article class="project-feature project-pefsl">
-            <div class="project-copy">
-              <h3>PEFSL</h3>
-              <p class="project-tagline">A Pipeline for Embedded Few-Shot Learning</p>
-              <p class="project-summary">A modular pipeline for the training, compilation, hardware synthesis and
-                deployment of a few-shot learning application on an FPGA SoC.</p>
-              <div class="project-links"><a href="https://github.com/brain-bzh/PEFSL">Source code on GitHub ↗</a></div>
+          <article class="project-events">
+            <h3>Event-based vision</h3>
+            <p class="project-tagline">Low-latency object detection with event cameras, on FPGA and on drones</p>
+            <p>The pixels of an event camera do not produce images: each one only reports the brightness changes it
+              sees, as they happen. With Ismail Amessegher, Matthieu Arzel and Jean-Philippe Diguet, we design neural
+              networks and hardware architectures that detect people and vehicles from these events, in less than 20 ms
+              on an FPGA.</p>
+            <figure class="event-demo">
+              <canvas id="event-camera" width="640" height="180" role="img"
+                aria-label="Simulation of a street scene. Left: what a standard camera sees. Right: the events, only where brightness changes: moving cars and a pedestrian."></canvas>
+              <div class="event-labels" aria-hidden="true"><span>Standard camera</span><span>Event camera</span></div>
+              <figcaption>Simulation. <b class="event-on">Red</b>: brighter, <b class="event-off">blue</b>: darker. Move
+                the pointer over the scene to move the camera: the still background appears.</figcaption>
+            </figure>
+            <div class="event-shots">
+              <figure><img src="{{ '/assets/img/projects/events/drone.jpg' | relative_url }}" width="640" height="347"
+                  loading="lazy" alt="Drone prototype carrying an event camera and an embedded GPU board">
+                <figcaption>Drone prototype</figcaption></figure>
+              <figure><img src="{{ '/assets/img/projects/events/indoor.jpg' | relative_url }}" width="640" height="360"
+                  loading="lazy" alt="Events seen from the drone above toy cars, with a detected vehicle">
+                <figcaption>In flight, above toy cars</figcaption></figure>
+              <figure><img src="{{ '/assets/img/projects/events/outdoor.jpg' | relative_url }}" width="640" height="360"
+                  loading="lazy" alt="Events recorded outdoors, with a detected pedestrian and a detected car">
+                <figcaption>Outdoors, pedestrian and cars</figcaption></figure>
             </div>
-            <div class="project-media project-media-photo"><img src="{{ '/assets/img/projects/pefsl.png' | relative_url }}"
-                alt="PEFSL demonstration: few-shot classification of a mug on an FPGA board" width="787" height="530"
-                loading="lazy"></div>
+            <p class="event-source">Images: Amessegher et al., <a
+                href="https://imt-atlantique.hal.science/hal-05280264">SSRR 2025</a>, <a
+                href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and resized.</p>
+            <div class="project-links"><a href="https://imt-atlantique.hal.science/hal-05280264">Paper ↗</a><a
+                href="https://youtu.be/OiB0UMzM5M4">Video ↗</a></div>
           </article>
         </div>
       </div>
@@ -184,16 +201,17 @@ permalink: /
                 href="https://imt-atlantique.hal.science/hal-05647847">HAL ↗</a></div>
           </article>
           <article class="paper">
-            <div class="paper-meta"><span class="venue-pill">ISCAS 2024</span></div>
-            <h3><a href="https://hal.science/hal-04559365">PEFSL: A deployment Pipeline for Embedded Few-Shot Learning
-                on a FPGA SoC <span aria-hidden="true">↗</span></a></h3>
-            <p>An open-source pipeline covering training, compilation, hardware synthesis and deployment of a few-shot
-              learning application on an FPGA SoC.</p>
-            <p class="authors">Lucas Grativol, Lubin Gauthier, Mathieu Léonardon, Jérémy Morlier, Antoine
-              Lavrard-Meyer, Guillaume Muller, Virginie Fresse, Matthieu Arzel</p>
-            <div class="paper-links"><a href="https://doi.org/10.1109/ISCAS58744.2024.10557995">Paper ↗</a><a
-                href="https://arxiv.org/abs/2404.19354">arXiv ↗</a><a href="https://github.com/brain-bzh/PEFSL">Code
-                ↗</a></div>
+            <div class="paper-meta"><span class="venue-pill">SSRR 2025</span></div>
+            <h3><a href="https://imt-atlantique.hal.science/hal-05280264">Towards Low-Latency Object Detection on Board
+                Reactive Search-and-Rescue Drones <span aria-hidden="true">↗</span></a></h3>
+            <p>A YOLO-based detector for RGB and event cameras, and its implementation on FPGA on board drones, in less
+              than 20 ms.</p>
+            <p class="authors">Ismail Amessegher, Arthur Gaudard, Kojo Nyamekye Anyinam-Boateng, Hugo Le Blevec, Lionel
+              Génevé, Florian Pouthier, Mathieu Léonardon, Hajer Fradi, Lucia Bergantin, Panagiotis Papadakis, Isabelle
+              Fantoni, Jean-Philippe Diguet, Matthieu Arzel</p>
+            <div class="paper-links"><a href="https://doi.org/10.1109/SSRR68451.2025.11391298">Paper ↗</a><a
+                href="https://imt-atlantique.hal.science/hal-05280264">HAL ↗</a><a
+                href="https://youtu.be/OiB0UMzM5M4">Video ↗</a></div>
           </article>
           <article class="paper">
             <div class="paper-meta"><span class="venue-pill">JOURNAL OF IMAGING 2022</span></div>
@@ -246,10 +264,10 @@ permalink: /
     <section class="people-section reveal-section" id="students">
       <div class="wrap section">
         <div class="section-side">
-          <h2>PhD students</h2>
+          <h2>Supervision</h2>
         </div>
         <div class="section-content">
-          <h3 class="phd-title">Current</h3>
+          <h3 class="phd-title">PhD students</h3>
           <ul class="phd-list">
             {% for s in site.data.phd.current %}
             <li class="phd-item">
@@ -266,7 +284,7 @@ permalink: /
             </li>
             {% endfor %}
           </ul>
-          <h3 class="phd-title">Former</h3>
+          <h3 class="phd-title">Former PhD students</h3>
           <ul class="phd-list">
             {% for s in site.data.phd.past %}
             <li class="phd-item">
@@ -280,6 +298,15 @@ permalink: /
               </div>
               {% if s.title %}<p class="phd-thesis">{{ s.title | escape }}</p>{% endif %}
               {% if s.with %}<p class="phd-with">{{ s.with | escape }}</p>{% endif %}
+            </li>
+            {% endfor %}
+          </ul>
+          <h3 class="phd-title">Former postdocs and engineers</h3>
+          <ul class="phd-list">
+            {% for s in site.data.phd.staff %}
+            <li class="phd-item">
+              <span class="phd-name">{% if s.linkedin %}<a href="{{ s.linkedin }}">{{ s.name | escape }}</a>{% else %}{{ s.name | escape }}{% endif %} <small>{{ s.years }}</small></span>
+              <p class="phd-with">{{ s.role | escape }}{% if s.with %} · {{ s.with | escape }}{% endif %}</p>
             </li>
             {% endfor %}
           </ul>

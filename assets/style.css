@@ -2127,9 +2127,7 @@ body {
 .project-feature { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: center; border-radius: 12px; padding: 30px 32px; color: #fff; box-shadow: var(--shadow-soft); }
 .project-feature + .project-feature { margin-top: 20px; }
 .project-aff3ct { background: linear-gradient(135deg, #2b94c3, #4bb4e3); }
-.project-pefsl { background: linear-gradient(135deg, #1f78b4, #5fa5cf); grid-template-columns: 1.4fr .6fr; padding: 24px 32px; }
 .project-feature h3 { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 42px); letter-spacing: -.03em; line-height: 1.05; margin: 0 0 6px; }
-.project-pefsl h3 { font-size: clamp(24px, 2.2vw, 30px); }
 .project-feature p { margin: 0 0 10px; color: #fff; }
 .project-feature .project-tagline { font-weight: 700; font-size: 17px; }
 .project-feature .project-summary { font-size: 14.5px; line-height: 1.55; opacity: .95; }
@@ -2137,7 +2135,27 @@ body {
 .project-links a { background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.55); color: #fff; padding: 6px 12px; border-radius: 6px; transition: background .2s ease, color .2s ease; }
 .project-links a:hover { background: #fff; color: #1f78b4; }
 .project-media img { display: block; width: 100%; height: auto; }
-.project-media-photo img { border-radius: 8px; border: 2px solid rgba(255, 255, 255, 0.7); }
+
+.project-events { margin-top: 20px; padding: 30px 32px; border: 1px solid #cde1e7; border-radius: 12px; background: var(--card-bg); box-shadow: var(--shadow-soft); }
+.project-events h3 { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3vw, 42px); letter-spacing: -.03em; line-height: 1.05; margin: 0 0 6px; }
+.project-events > p { margin: 0 0 14px; font-size: 15px; line-height: 1.6; }
+.project-events .project-tagline { font-weight: 700; font-size: 17px; line-height: 1.4; margin-bottom: 10px; }
+.project-events figure { margin: 0; }
+.project-events figcaption, .project-events .event-source { color: var(--muted); font-size: 13px; line-height: 1.45; margin: 8px 0 0; }
+.event-demo canvas { display: block; width: 100%; height: auto; border: 1px solid #cde1e7; border-radius: 8px; touch-action: pan-y; }
+.event-labels { display: grid; grid-template-columns: 1fr 1fr; margin-top: 8px; font-size: 13px; font-weight: 700; text-align: center; }
+.event-on { color: #c62632; }
+.event-off { color: #2440d8; }
+.event-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 20px; }
+.event-shots img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 1px solid #cde1e7; border-radius: 8px; }
+.project-events .project-links a { background: var(--accent-light); border-color: transparent; color: var(--accent); }
+.project-events .project-links a:hover { background: var(--accent); color: #fff; }
+.phd-name a:hover { color: var(--accent); }
+html[data-theme="dark"] .project-events { background: rgba(18, 36, 46, 0.7); }
+html[data-theme="dark"] .project-events, html[data-theme="dark"] .event-demo canvas, html[data-theme="dark"] .event-shots img { border-color: #24424f; }
+html[data-theme="dark"] .event-on { color: #ff7b83; }
+html[data-theme="dark"] .event-off { color: #8fa2ff; }
+@media (max-width: 600px) { .event-shots { grid-template-columns: 1fr; } .project-events { padding: 22px 18px; } }
 
 /* PhD students */
 .phd-title { font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 24px; letter-spacing: -.02em; margin: 0 0 12px; }
@@ -2169,8 +2187,7 @@ html[data-theme="dark"] .facts li { border-color: #24424f; }
 @media (max-width: 900px) {
   .hero-person { grid-template-columns: 1fr; row-gap: 36px; }
   .hero-portrait { justify-self: start; width: min(100%, 300px); }
-  .project-feature, .project-pefsl { grid-template-columns: 1fr; }
-  .phd-list, .themes.facts { grid-template-columns: 1fr; }
+  .project-feature,   .phd-list, .themes.facts { grid-template-columns: 1fr; }
 }
 
 .contact-card-link small object a { text-decoration: underline; text-underline-offset: 3px; }

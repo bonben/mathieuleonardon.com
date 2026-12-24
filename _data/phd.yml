@@ -18,18 +18,18 @@ current:
   - name: Elise Lagarde
     since: 2025
     with: CIFRE with Arkane · with Télécom Paris
-  - name: Jérémy Morlier
-    since: 2023
-    title: "Co design de réseaux de neurones et de leur architecture : une approche comparée"
-    with: ANR JCJC ProPruNN · with Vincent Gripon
-    thesis: s386445
-    scholar: https://scholar.google.com/citations?user=oWRu5csAAAAJ
+past:
   - name: Ismail Amessegher
-    since: 2022
+    defended: 2026
     title: Co-conception de modèles profonds de détection d'objet et d'architectures FPGA pour la vision événementielle embarquée à très faible latence
     with: with Matthieu Arzel and Jean-Philippe Diguet
-    thesis: s363694
-past:
+    thesis: 2026IMTA0571
+  - name: Jérémy Morlier
+    defended: 2026
+    title: "Co design de réseaux de neurones et de leur architecture : une approche comparée"
+    with: ANR JCJC ProPruNN · with Vincent Gripon
+    thesis: 2026IMTA0561
+    scholar: https://scholar.google.com/citations?user=oWRu5csAAAAJ
   - name: Karl La Grassa
     defended: 2026
     title: "Du langage au matériel : une gestion de trafic flexible en P4"
@@ -63,3 +63,23 @@ past:
     thesis: 2023IMTA0350
     scholar: https://scholar.google.com/citations?user=RiBJSEQAAAAJ
     linkedin: https://www.linkedin.com/in/hugo-tessier-602aab200/
+# Former postdocs and research engineers (from the CV).
+staff:
+  - name: Hugo Le Blevec
+    years: 2024-2025
+    role: Postdoc
+    linkedin: https://www.linkedin.com/in/hugo-le-blevec/
+  - name: Manon Renault
+    years: 2024-2025
+    role: Research engineer
+    with: with Bastien Pasdeloup
+    linkedin: https://www.linkedin.com/in/manon-renault-pro/
+  - name: Hugo Tessier
+    years: "2023"
+    role: Postdoc
+    linkedin: https://www.linkedin.com/in/hugo-tessier-602aab200/
+  - name: Hamoud Younes
+    years: 2022-2023
+    role: Postdoc
+    with: GoodFloow
+    linkedin: https://www.linkedin.com/in/hamoud-younes-phd-7b53891ab/
